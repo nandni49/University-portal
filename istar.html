@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+       header {
+    border: 2px solid #a0a0a0; /* Light Gray border */
+    background-color: #87CEEB; /* Light Sky Blue */
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    background-image: url(istar.png);
+    height: 150px;
+    width: 250px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.uni {
+    display: flex;
+    margin-left: 200px;
+    font-style: initial;
+    font-size: 35px;
+    margin: auto;
+    color: #1B263B; /* Dark Slate Blue */
+    font-weight: 700;
+}
+
+.navbar {
+    display: flex;
+    background-color: #5DADE2; /* Medium Blue */
+    padding: 10px;
+    text-align: center;
+    justify-content: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-item {
+    color: #F0F3F4; /* Very Light Gray */
+    padding: 15px 90px;
+    margin-right: 10px;
+    cursor: pointer;
+    text-align: center;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+}
+
+.nav-item:hover {
+    background-color: #2874A6; /* Darker Blue */
+    color: white;
+}
+
+.leftframe {
+    float: left;
+    height: 600px;
+    width: 280px;
+    background-color: #AED6F1; /* Light Blue */
+    border: 1px solid #2980B9; /* Bright Blue */
+    font-size: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+    color: #1B4F72; /* Dark Blue */
+}
+
+.leftframe a {
+    display: block;
+    margin: 12px 0;
+    color: #1B4F72; /* Dark Blue */
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.leftframe a:hover {
+    text-decoration: underline;
+    color: #154360; /* Darker Blue */
+}
+
+.rightframe {
+    float: right;
+    height: 600px;
+    width: 1277px;
+    background-color: #FDFEFE; /* Almost White */
+    border: 1px solid #D6DBDF; /* Light Gray */
+    font-size: 18px;
+    padding: 20px;
+    box-sizing: border-box;
+    color: #1B263B; /* Dark Slate Blue */
+}
+
+iframe {
+    margin: 50px;
+    border: none;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    border-radius: 5px;
+}
+
+    </style>
+    <title>University site</title>
+</head>
+<body>
+    <header ><div class="logo"></div>
+        <div class="uni"> Institute of Science & Technology for Advanced Studies & Research (ISTAR)</div></header>
+        
+    <div class="navbar">
+  <a href="homepage.html" class="nav-item">HOME</a>
+  <a href="semcom.html" class="nav-item">SEMCOM</a>
+  <a href="adit.html" class="nav-item">ADIT</a>
+  <a href="mbit.html" class="nav-item">MBIT</a>
+</div>
+
+    <div class="leftframe">
+        
+        <a href="cs.html" target="iframe1">Computer Science Department</a>
+            <a href="oc.html" target="iframe1">Organic Chemistry</a>
+            <a href="ic.html" target="iframe1">Industrial chemistry</a>
+            <a href="mihs.html" target="iframe1">MIHS</a>
+        
+    </div>
+    <div class="rightframe"><iframe name="iframe1" src="istar_welcome.html" height="500px" width="1150px"></iframe>
+    
+    </div>
+</body>
+</html>
